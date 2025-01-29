@@ -1,6 +1,3 @@
-## 📚 Convention
-
-
 ### 1. Issue
 이슈 템플릿에 맞춰 작성하며, 템플릿은 크게 4가지 종류가 있습니다.
 
@@ -31,7 +28,7 @@
 <br>
 
 ---
-### 3.Commit
+### 3. Commit
 > `${commit type}: ${commit message} - #${이슈 번호}`
 > `body`
 
