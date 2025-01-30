@@ -96,3 +96,19 @@ ex) #이슈번호, #이슈번호
 > 리뷰어가 특별히 봐주었으면 하는 부분이 있다면 작성해주세요  
 > ex) 메서드 XXX의 이름을 더 잘 짓고 싶은데 혹시 좋은 명칭이 있을까요?
 ```
+
+---
+
+### 5. Merge
+`Pull Request`의 방향은 크게 두 가지로 나눌 수 있습니다.
+
+1. **squash and merge**: `feature` → `main` or `main` → `production`
+2. **create a merge commit**: `main` → `feature`
+
+1번의 경우 `squash and merge`방식을 사용합니다.
+- 여러 개의 커밋이 하나로 압축되어 올라가기 때문에 main 브랜치가 깔끔해짐
+- 각 기능별로 하나의 커밋으로 관리되어 히스토리 파악이 쉬워짐
+단, squash 이후에는 기존 브랜치와의 연결이 끊어진다는 점을 유의해야 합니다.
+
+2번의 경우 `create a merge commit` 방식을 사용합니다.
+각 `feature` 브랜치는 최신 내용을 유지해야하기 때문에 `main` 브랜치로부터 최신 커밋 내역을 받아와야 할 필요가 있기 때문에 해당 방식을 사용합니다.
